@@ -1,107 +1,240 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nandini Patil | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nandini Patil | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="site-header" id="top">
-    <a class="brand" href="#top">Nandini Patil</a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About Me</a>
-      <a href="#projects">Project Details</a>
-      <a href="#skills">Skills</a>
-      <a href="#recommendations">Recommendations</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="profile section" id="about">
-      <div class="profile-photo">
-        <img src="profile.jpeg" alt="Profile photo of Nandini Patil"
-             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-        <div class="photo-placeholder" aria-label="Add your profile photo">NP</div>
-      </div>
-      <div class="profile-info">
-        <h1>Nandini Patil</h1>
-        <p class="role">Computer Science Postgraduate | Data Analytics</p>
-        <p>Hello! I am Nandini Patil, a Computer Science postgraduate student interested in data analytics and technology. I enjoy working with data, creating dashboards, and finding useful insights. I have hands-on practice with Excel, SQL, Python, and Power BI, and I am always ready to learn new skills and work on real-world projects.</p>
-        <a class="primary-button" href="#projects">Explore My Projects</a>
-      </div>
-    </section>
+<body id="top">
 
-    <section class="section" id="skills">
-      <div class="section-heading">
-        <p class="eyebrow">WHAT I WORK WITH</p>
-        <h2>Skills</h2>
-      </div>
-      <div class="skill-grid">
-        <article class="skill-card"><i class="devicon-python-plain colored"></i><h3>Python</h3><p>Data handling and basic analysis</p></article>
-        <article class="skill-card"><i class="devicon-mysql-plain colored"></i><h3>SQL</h3><p>Queries, joins, and data retrieval</p></article>
-        <article class="skill-card"><i class="devicon-microsoftsqlserver-plain colored"></i><h3>Power BI</h3><p>Interactive dashboards and reports</p></article>
-        <article class="skill-card"><i class="devicon-google-plain colored"></i><h3>Microsoft Excel</h3><p>Formulas, sorting, and data analysis</p></article>
-        <article class="skill-card"><i class="devicon-html5-plain colored"></i><h3>HTML, CSS & JavaScript</h3><p>Responsive web page development</p></article>
-      </div>
-    </section>
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <a href="#top" class="brand profile_name">Nandini Patil</a>
 
-    <section class="section" id="projects">
-      <div class="section-heading">
-        <p class="eyebrow">MY WORK</p>
-        <h2>Project Details</h2>
-      </div>
-      <div class="project-grid">
-        <article class="project-card">
-          <span class="project-number">01</span>
-          <h3>Mobile Sales Analytics Dashboard</h3>
-          <p>Created a Power BI dashboard to explore mobile sales, quantity, transactions, customer ratings, payment methods, and brand performance.</p>
-          <p class="tags">Power BI · Data Visualization · Dashboard</p>
-        </article>
-        <article class="project-card">
-          <span class="project-number">02</span>
-          <h3>PhonePe Pulse Data Analysis</h3>
-          <p>Worked with PhonePe Pulse data to explore transaction trends across states, districts, periods, and transaction categories.</p>
-          <p class="tags">Power BI · Power Query · DAX</p>
-        </article>
-        <article class="project-card">
-          <span class="project-number">03</span>
-          <h3>Retail Store Analytics</h3>
-          <p>Practised analysing retail store data using SQL and Power BI to understand sales patterns and summarize business performance.</p>
-          <p class="tags">PostgreSQL · SQL · Power BI</p>
-        </article>
-      </div>
-    </section>
+        <nav class="topmenu">
+            <a href="#about-me-section">About Me</a>
+            <a href="#projects-section">Project Details</a>
+            <a href="#skills-section">Skills</a>
+            <a href="#recommendations">Recommendations</a>
+        </nav>
+    </header>
 
-    <section class="section" id="recommendations">
-      <div class="section-heading">
-        <p class="eyebrow">KIND WORDS</p>
-        <h2>Recommendations</h2>
-      </div>
-      <div class="recommendation-grid" id="recommendationList">
-        <blockquote class="recommendation-card">“Nandini is a sincere learner who approaches new technical concepts with curiosity and a positive attitude.”<cite>— Sample recommendation; replace with an approved real reference</cite></blockquote>
-        <blockquote class="recommendation-card">“She demonstrates patience while solving problems and takes feedback as an opportunity to improve.”<cite>— Sample recommendation; replace with an approved real reference</cite></blockquote>
-        <blockquote class="recommendation-card">“Her interest in data analytics and willingness to practise make her a motivated student.”<cite>— Sample recommendation; replace with an approved real reference</cite></blockquote>
-      </div>
+    <main>
 
-      <div class="recommendation-form-wrap">
-        <h3>Leave a Recommendation</h3>
-        <form id="recommendationForm">
-          <label for="recommenderName">Your name</label>
-          <input id="recommenderName" name="name" type="text" placeholder="Enter your name" required>
-          <label for="recommendationText">Your recommendation</label>
-          <textarea id="recommendationText" name="recommendation" rows="4" placeholder="Write your recommendation..." required></textarea>
-          <button class="primary-button" type="submit">Submit Recommendation</button>
-        </form>
-        <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
-      </div>
-    </section>
-  </main>
+        <!-- About Me Section -->
+        <section id="about-me-section" class="section profile">
 
-  <a class="home-button" href="#top" aria-label="Go to top" title="Go to top">⌂</a>
-  <footer><p>© 2026 Nandini Patil. Created with HTML, CSS and JavaScript.</p></footer>
-  <script src="script.js"></script>
+            <div class="profile-photo">
+                <img src="profile.jpeg"
+                     alt="Nandini Patil Profile Picture">
+            </div>
+
+            <div class="profile-info">
+                <h1 class="profile_name">Nandini Patil</h1>
+
+                <p class="role">
+                    Computer Science Postgraduate | Data Analytics
+                </p>
+
+                <p>
+                    Hello! I am Nandini Patil, a Computer Science postgraduate
+                    student with a strong interest in Data Analytics and
+                    Technology. I have practical knowledge of Python, SQL,
+                    Microsoft Excel and Power BI. I enjoy analysing data,
+                    creating interactive dashboards and solving problems.
+                    I am passionate about learning new technologies and
+                    building my career in the IT industry.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Skills Section -->
+        <section id="skills-section" class="section">
+
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I CAN DO</p>
+                <h2>My Skills</h2>
+            </div>
+
+            <div class="skill-grid">
+
+                <div class="skill skill-card">
+                    <img src="https://cdn.simpleicons.org/python/3776AB"
+                         alt="Python Logo" width="55" height="55">
+                    <h3>Python</h3>
+                    <p>Programming, data cleaning and data analysis.</p>
+                </div>
+
+                <div class="skill skill-card">
+                    <img src="https://cdn.simpleicons.org/mysql/4479A1"
+                         alt="SQL Logo" width="55" height="55">
+                    <h3>SQL</h3>
+                    <p>Queries, joins, filtering and database management.</p>
+                </div>
+
+                <div class="skill skill-card">
+                    <img src="https://cdn.simpleicons.org/powerbi/F2C811"
+                         alt="Power BI Logo" width="55" height="55">
+                    <h3>Power BI</h3>
+                    <p>Interactive dashboards and data visualization.</p>
+                </div>
+
+                <div class="skill skill-card">
+                    <img src="https://cdn.simpleicons.org/microsoftexcel/217346"
+                         alt="Microsoft Excel Logo" width="55" height="55">
+                    <h3>Microsoft Excel</h3>
+                    <p>Formulas, charts, pivot tables and data analysis.</p>
+                </div>
+
+                <div class="skill skill-card">
+                    <img src="https://cdn.simpleicons.org/postgresql/4169E1"
+                         alt="PostgreSQL Logo" width="55" height="55">
+                    <h3>PostgreSQL</h3>
+                    <p>Relational databases and SQL operations.</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Projects Section -->
+        <section id="projects-section" class="section">
+
+            <div class="section-heading">
+                <p class="eyebrow">MY WORK</p>
+                <h2>Project Details</h2>
+            </div>
+
+            <div class="project-grid">
+
+                <div class="project-card">
+                    <h3>Mobile Sales Analytics Dashboard</h3>
+                    <p>
+                        Developed a Power BI dashboard to analyse mobile
+                        sales, total transactions, quantity, customer
+                        ratings, payment methods and brand performance.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <h3>PhonePe Pulse Data Analysis</h3>
+                    <p>
+                        Analysed PhonePe transaction data to understand
+                        digital payment trends across Indian states,
+                        districts, transaction types and time periods
+                        using Power BI and DAX.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Retail Store Analytics Dashboard</h3>
+                    <p>
+                        Worked on retail store data using PostgreSQL
+                        and Power BI to analyse sales performance,
+                        product information and business trends.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Recommendations Section -->
+        <section id="recommendations" class="section">
+
+            <div class="section-heading">
+                <p class="eyebrow">KIND WORDS</p>
+                <h2>Recommendations</h2>
+            </div>
+
+            <div class="recommendation-grid" id="recommendationList">
+
+                <blockquote class="recommendation recommendation-card">
+                    Nandini is a dedicated and enthusiastic learner
+                    who shows a strong interest in technology and
+                    data analytics. Her willingness to learn new
+                    concepts and improve her skills is appreciable.
+                </blockquote>
+
+                <blockquote class="recommendation recommendation-card">
+                    Nandini demonstrates good problem-solving skills
+                    and a positive attitude towards practical projects.
+                    She is hardworking, responsible and always ready
+                    to learn new technologies.
+                </blockquote>
+
+                <blockquote class="recommendation recommendation-card">
+                    Nandini has a keen interest in Python, SQL, Excel
+                    and Power BI. Her dedication to learning and her
+                    interest in data visualization make her a
+                    motivated computer science student.
+                </blockquote>
+
+            </div>
+
+
+            <!-- Add New Recommendation -->
+            <div class="recommendation-form-wrap">
+
+                <h3>Leave a Recommendation</h3>
+
+                <form id="recommendationForm">
+
+                    <label for="recommenderName">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="recommenderName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                    <label for="recommendationText">
+                        Your Recommendation
+                    </label>
+
+                    <textarea
+                        id="recommendationText"
+                        rows="4"
+                        placeholder="Write your recommendation..."
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="primary-button">
+                        Submit Recommendation
+                    </button>
+
+                </form>
+
+                <p id="formMessage" class="form-message"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Home Icon -->
+    <div class="iconbutton">
+        <a href="#top" class="home-button" title="Go to Home">
+            &#8962;
+        </a>
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            Copyright 2026 Nandini Patil.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
